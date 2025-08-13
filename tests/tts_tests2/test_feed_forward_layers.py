@@ -18,7 +18,7 @@ def test_encoder():
         in_hidden_channels=14,
         encoder_type="relative_position_transformer",
         encoder_params={
-            "hidden_channels_ffn": 768,
+            "hidden_channels_ffn": 1024,
             "num_heads": 2,
             "kernel_size": 3,
             "dropout_p": 0.1,
